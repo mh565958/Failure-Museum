@@ -76,7 +76,7 @@ h1, h2, h3, .hero-title, .section-title {
     align-items: center;
     overflow: hidden;
     padding-top: 40px;
-    background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.8)), url('file:///C:/Users/mh565/.gemini/antigravity/brain/185b1933-e34d-4fa1-ae22-332f66c4171b/.user_uploaded/media__1784623571577.png');
+    background: linear-gradient(rgba(10, 10, 10, 0.7), rgba(10, 10, 10, 0.8)), url('images/media__1784623571577.png');
     background-size: cover;
     background-position: center;
 }
@@ -463,7 +463,7 @@ h1, h2, h3, .hero-title, .section-title {
 
 /* Trophy Room */
 #messi-trophy-room {
-    background: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)), url('file:///C:/Users/mh565/.gemini/antigravity/brain/185b1933-e34d-4fa1-ae22-332f66c4171b/.user_uploaded/media__1784623848234.png');
+    background: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)), url('images/media__1784623848234.png');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
